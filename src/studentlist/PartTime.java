@@ -11,6 +11,7 @@ package studentlist;
 public class PartTime {
     private int time ;
     private int sid;
+    //this is brnch code
 
     /**
      * @return the time
